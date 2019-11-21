@@ -1,3 +1,0 @@
-Per eseguire l'esercizio 1 che chiedeva di fare inserire un username dall'utente e mostrarlo nei messaggi che invia il server ho modificato il file SendUserInputToServer.java.
-Ho inserito un System.out.println che dice all'utente di inserire un nickname e tramite uno scanner acquisisco la stringa che l'utente inserisce.
-Poi nel "do" nel comando in cui leggo il messaggio che l'utente vuole inviare ho aggiunto il nickname così quando il server stamperà la stringa che l'utente ha inserito stamperà anche il nickname.
