@@ -13,7 +13,11 @@ Il protocollo UDP è un protocollo **non affidabile** perchè:
 
 ## Esercitazione N.1
 
-Per eseguire l'esercitazione 1 che chiedeva di fare inserire un username dall'utente e mostrarlo nei messaggi che invia il server ho **modificato** il file **SendUserInputToServer.java.**
+Per eseguire l'esercitazione 1 che chiedeva di fare inserire un username dall'utente e mostrarlo nei messaggi che invia il server ho **inserito** una **MenuBar** nell'interfaccia grafica con la voce "Inserisci username".
+
+Una volta cliccata la voce ci apre una finestra in cui dobbiamo **inserire** il nostro **username**.
+
+Una volta inserito l'username possiamo procedere 
 
 Ho inserito un **System.out.println** che dice all'utente di inserire un **nickname** e tramite uno scanner acquisisco la stringa che l'utente inserisce.
 
