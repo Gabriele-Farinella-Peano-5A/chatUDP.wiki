@@ -15,6 +15,6 @@ Il protocollo UDP è un protocollo **non affidabile** perchè:
 
 Per eseguire l'esercitazione 1 che chiedeva di fare inserire un username dall'utente e mostrarlo nei messaggi che invia il server ho inserito un **System.out.println** che dice all'utente di inserire un **nickname** e tramite uno scanner acquisisco la stringa che l'utente inserisce.
 
-Poi nel **"do"** ho ""concatenato"" l'username con il messaggio che l'utente inserisce grazie al comando:
+Poi nel **"do"** ho **concatenato** l'username con il messaggio che l'utente inserisce grazie al comando:
 
-""messaggio = username.concat(": " + messaggio);""
+**messaggio = username.concat(": " + messaggio);**
