@@ -26,3 +26,9 @@ L'interfaccia è composta da un **MenuBar** che permette di applicare l'esercizi
 L'area per inserire l'username è stata automatizzata grazie a **JOptionPane** che permette di acquisire l'input immesso da tastiera.
 
 Il TextField invece ha un **FocusListener** che permette di cancellare i contenuto del messaggio dal TextField una volta inviato.
+
+## Esercitazione N.3 (VISUALIZZAZIONE ULTIMI 10 MESSAGGI)
+
+Nell'esercitazione che chiedeva di far visualizzare gli ultimo 10 messaggi inviati ad un nuovo Client che si connette ho usato una **LinkedList** che salva gli ultimi 10 messaggi inviati e li stampa quando un nuovo client si collega.
+
+Grazie alla LinkedList se **superiamo** i 10 messaggi inviati viene cancellato il primo messaggio che era nella lista e viene inserito l'ultimo inviato cosicchè il client che si collega veda sempre e comunque gli **ultimi** 10 messaggi inviati
