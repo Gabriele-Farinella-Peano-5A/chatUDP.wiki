@@ -21,7 +21,7 @@ Poi nel **"do"** ho **concatenato** l'username con il messaggio che l'utente ins
 
 ## Esercitazione N.2 (INTERFACCIA GRAFICA)
 
-L'interfaccia è composta da un **MenuBar** che permette di applicare l'esercizio precedente e quindi di inserire **l'username** anche nell'interfaccia grafica, da un **TextArea* che permette di visualizzare la chat, da un **TextField** che permette di scrivere i messaggi da inviare nella chat e da un **Button** che permette di inviare i messaggi.
+L'interfaccia è composta da un **MenuBar** che permette di applicare l'esercizio precedente e quindi di inserire **l'username** anche nell'interfaccia grafica, da un **TextArea** che permette di visualizzare la chat, da un **TextField** che permette di scrivere i messaggi da inviare nella chat e da un **Button** che permette di inviare i messaggi.
 
 L'area per inserire l'username è stata automatizzata grazie a **JOptionPane** che permette di acquisire l'input immesso da tastiera.
 
