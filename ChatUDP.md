@@ -11,10 +11,18 @@ Il protocollo UDP è un protocollo **non affidabile** perchè:
 
 # Esercitazioni
 
-## Esercitazione N.1
+## Esercitazione N.1 (USERNAME)
 
 Per eseguire l'esercitazione 1 che chiedeva di fare inserire un username dall'utente e mostrarlo nei messaggi che invia il server ho inserito un **System.out.println** che dice all'utente di inserire un **nickname** e tramite uno scanner acquisisco la stringa che l'utente inserisce.
 
 Poi nel **"do"** ho **concatenato** l'username con il messaggio che l'utente inserisce grazie al comando:
 
 **messaggio = username.concat(": " + messaggio);**
+
+## Esercitazione N.2 (INTERFACCIA GRAFICA)
+
+L'interfaccia è composta da un **MenuBar** che permette di applicare l'esercizio precedente e quindi di inserire **l'username** anche nell'interfaccia grafica, da un **TextArea* che permette di visualizzare la chat, da un **TextField** che permette di scrivere i messaggi da inviare nella chat e da un **Button** che permette di inviare i messaggi.
+
+L'area per inserire l'username è stata automatizzata grazie a **JOptionPane** che permette di acquisire l'input immesso da tastiera.
+
+Il TextField invece ha un **FocusListener** che permette di cancellare i contenuto del messaggio dal TextField una volta inviato.
